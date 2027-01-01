@@ -7,12 +7,12 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "./img/pooping_doggo.png",
+      "src": "./img/icon.jpg",
       "sizes": "512x512",
       "type": "image/png"
-    }
+    },
     {
-      "src": "./img/shit.png",
+      "src": "./img/icon.jpg",
       "sizes": "192x192",
       "type": "image/png"
     }
