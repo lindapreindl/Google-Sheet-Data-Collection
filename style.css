@@ -1,0 +1,249 @@
+body{
+    height: 100vh;
+    width: 100vw;
+    padding: 0 0 0 0;
+    margin: 0 0 0 0;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+a{
+    text-decoration: none;
+}
+
+.lights{
+    width: 100vw;
+}
+
+.lichterkette-container {
+  width: 100%;
+  overflow: hidden; /* Versteckt alles, was links und rechts übersteht */
+}
+
+.lichterkette-track {
+  display: flex;
+  width: max-content; /* Passt die Breite exakt an beide Bilder zusammen an */
+  animation: einlaufen 10s linear infinite;
+}
+
+.lichterkette-track img {
+  height: 15vh; /* Höhe deiner Lichterkette nach Wunsch anpassen */
+  width: auto;
+  flex-shrink: 0; /* Verhindert, dass die Bilder zusammengedrückt werden */
+}
+
+@keyframes einlaufen {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Verschiebt den Track genau um die Breite eines Bildes (50% der Gesamtbreite) */
+    transform: translateX(-50%);
+  }
+}
+
+.lichterkette-rechts-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.lichterkette-rechts-track {
+  display: flex;
+  width: max-content;
+  animation: einlaufenRechts 10s linear infinite;
+}
+
+.lichterkette-rechts-track img {
+  height: 15vh;
+  width: auto;
+  flex-shrink: 0;
+}
+
+@keyframes einlaufenRechts {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+
+
+#bodyStart{
+    height: 100vh;
+    width: 100vw;
+    background-image: url(./img/es_drueckt.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10vh;
+}
+
+#contentStart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#contentStart p{
+    font-size: 5vh;
+    background-color: blue;
+    border: 5px dotted black;
+  display: inline-block; /* Passt den Hintergrund genau an die Textbreite an */
+  padding: 4px 10px;
+  border-radius: 4px;
+  animation: farbWechselSanft 1s infinite alternate;
+}
+
+@keyframes farbWechselSanft {
+  0% {
+    background-color: #ffeb3b; /* Farbe 1 (z. B. Gelb) */
+  }
+  100% {
+    background-color: #4caf50; /* Farbe 2 (z. B. Grün) */
+  }
+}
+
+
+button {
+    display: flex;
+    gap: 10px;
+    padding: 8px;
+    background-color: lightblue;
+    border: 3px solid black;
+    border-radius: 10pt;
+    font-size: 6vh;
+    cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  
+  /* Animation: Name | Dauer | Verzögerung | Endzustand beibehalten */
+  animation: fadeInButton 0.4s ease-out 1s forwards;
+}
+
+@keyframes fadeInButton {
+  0% {
+    opacity: 0;
+    visibility: hidden;
+  }
+  100% {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+button img{
+    height: 8vh;
+}
+
+button:hover{
+    background-color: white;
+}
+
+
+
+
+
+
+#bodyChoose{
+    height: 100vh;
+    width: 100vw;
+    background-image: url(./img/bricks.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contentChoose{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10vh;
+}
+
+#contentChoose p{
+    text-align: center;
+    font-size: 5vh;
+    background-color: blue;
+    border: 5px dotted black;
+    padding: 5px;
+}
+
+#buttonsChoose{
+    display: flex;
+    gap: 5vw;
+}
+
+#buttonsChoose img{
+    width: 25vw;
+    border-radius: 12px;
+}
+
+.hover-grow {
+  display: inline-block; /* Wichtig für Links (<a>) oder Spans, damit transform greift */
+  transition: transform 0.3s ease; /* Steuert die Geschwindigkeit der Vergrößerung */
+}
+
+.hover-grow:hover {
+  transform: scale(1.1); /* Vergrößert das Element um 10 % */
+}
+
+
+
+
+
+#bodyFinally{
+    height: 100vh;
+    width: 100vw;
+    background-image: url(./img/karo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5vh;
+}
+
+
+.bild-drehen {
+    height: 15vh;
+  transition: transform 0.5s ease-in-out; 
+}
+
+.bild-drehen:hover {
+  transform: rotate(360deg); 
+}
+
+fieldset{
+    border: none;
+}
+
+fieldset legend{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.schrift-mit-rand {
+  color: #000000; 
+  font-weight: bold;
+  text-shadow: 
+    -1px -1px 0 #ffffff,  
+     1px -1px 0 #ffffff,
+    -1px  1px 0 #ffffff,
+     1px  1px 0 #ffffff;
+}
+
+label{
+    font-weight: bold;
+    font-size: 20px;
+}
