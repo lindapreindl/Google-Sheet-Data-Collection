@@ -11,5 +11,10 @@
       "sizes": "512x512",
       "type": "image/png"
     }
+    {
+      "src": "./img/shit.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
   ]
 }
